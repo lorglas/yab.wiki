@@ -5,12 +5,12 @@ new features:
 - SPINCONTROL WITH / WITHOUT LABEL
 - DROPBOX WITH / WITHOUT LABEL
 - Radio / Checkbox with Label and without Label
-- ID = MEDIASOUND play \"URL.mp3\"\n"				
+- ID = MEDIASOUND play \"URL.mp3\"				
 - MEDIASOUND STOP ID
 
 old features, reactivate:
-- ID= SOUND PLAY \"02 - Let Her Go.mp3\"\n"
-- SOUND STOP ID\n"
+- ID= SOUND PLAY \"song with whitespaces.mp3\"
+- SOUND STOP ID
 - SOUND WAIT ID
 
 bug fixes:
@@ -20,6 +20,8 @@ bug fixes:
 not completed:
 - Tabview del is working, but today there is a problem to at the old tabview
 - DROPBOX MIN Height or Font Height not fixed in YAB Code
+- Textcontrol set align right, not fixed, because Haiku Issue
+- LOCALIZE doesn't work again due to changes in haiku.
 
 yab Version 1.7.6 (fixed by lorglas and Stippi)
 - Graphic error in Transparence fixed
